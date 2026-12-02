@@ -21,13 +21,12 @@ DiDOM - simple and fast HTML parser.
 - [Supported selectors](#supported-selectors)
 - [Changing content](#changing-content)
 - [Output](#output)
-- [Working with elements](#working-with-elements)
     - [Creating a new element](#creating-a-new-element)
     - [Getting the name of an element](#getting-the-name-of-an-element)
     - [Getting parent element](#getting-parent-element)
     - [Getting sibling elements](#getting-sibling-elements)
     - [Getting the child elements](#getting-the-child-elements)
-    - [Getting document](#getting-document)
+    - [Getting owner document](#getting-owner-document)
     - [Working with element attributes](#working-with-element-attributes)
     - [Comparing elements](#comparing-elements)
     - [Adding a child element](#adding-a-child-element)
@@ -255,7 +254,7 @@ $document->find('a[href*=example.com]');
 $document->find('a.foo::text');
 
 // address and title of all the fields with "bar" class
-$document->find('a.bar::attr(href|title)');
+$document->find('a.bar::attr(href, title)');
 ```
 
 ## Changing content
